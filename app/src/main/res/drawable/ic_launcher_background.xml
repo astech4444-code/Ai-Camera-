@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Base premium dark gradient background -->
+    <path
+        android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="108"
+                android:endY="108"
+                android:type="linear">
+                <!-- Transition from dark luxury charcoal slate to deep black -->
+                <item android:offset="0.0" android:color="#0F172A" />
+                <item android:offset="1.0" android:color="#07090E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    
+    <!-- Sophisticated camera metering dial ticks overlays -->
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.2"
+        android:pathData="M54,4 L54,12" />
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.2"
+        android:pathData="M54,96 L54,104" />
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.2"
+        android:pathData="M4,54 L12,54" />
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.2"
+        android:pathData="M96,54 L104,54" />
+
+    <!-- Isometric micro grid ticks -->
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round"
+        android:pathData="M18,18 L24,18 M18,18 L18,24" />
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round"
+        android:pathData="M90,18 L84,18 M90,18 L90,24" />
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round"
+        android:pathData="M18,90 L24,90 M18,90 L18,84" />
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round"
+        android:pathData="M90,90 L84,90 M90,90 L90,84" />
+</vector>
